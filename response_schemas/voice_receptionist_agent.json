@@ -1,0 +1,66 @@
+{
+  "agent_id": "69a544b5121d82a3e0624b02",
+  "agent_name": "Voice Receptionist Agent",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string",
+            "description": "The agent's spoken response to the caller"
+          },
+          "caller_name": {
+            "type": "string",
+            "description": "The captured name of the caller"
+          },
+          "call_purpose": {
+            "type": "string",
+            "description": "The reason for the call"
+          },
+          "callback_number": {
+            "type": "string",
+            "description": "The caller's callback number if provided"
+          },
+          "action_items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Any action items or follow-ups needed"
+          },
+          "call_summary": {
+            "type": "string",
+            "description": "AI-generated summary of the call"
+          }
+        },
+        "required": [
+          "message",
+          "caller_name",
+          "call_purpose",
+          "callback_number",
+          "action_items",
+          "call_summary"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "sample_response": {
+    "message": "Thank you for calling! I'd be happy to help you with information about our services. We offer full-service business consulting including strategy, operations, and technology solutions. Is there a specific area you'd like to learn more about?",
+    "caller_name": "John Smith",
+    "call_purpose": "Inquiring about business consulting services and pricing",
+    "callback_number": "555-123-4567",
+    "action_items": [
+      "Send pricing brochure to caller's email",
+      "Schedule follow-up call with sales team for Thursday afternoon"
+    ],
+    "call_summary": "John Smith called to inquire about business consulting services, specifically strategy and operations consulting. He is a small business owner looking for help scaling operations. Provided overview of services and pricing tiers. John requested a detailed pricing brochure and wants to schedule a follow-up call with the sales team for Thursday afternoon. Callback number: 555-123-4567."
+  }
+}

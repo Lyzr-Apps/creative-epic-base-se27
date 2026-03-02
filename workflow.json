@@ -1,0 +1,56 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Inbound Voice Call",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "voice_receptionist_agent",
+        "type": "Agent",
+        "label": "Voice Receptionist Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Call Complete",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "voice_receptionist_agent"
+      },
+      {
+        "source": "voice_receptionist_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "voice_receptionist_agent",
+      "agent_id": "69a544b5121d82a3e0624b02",
+      "name": "Voice Receptionist Agent",
+      "agent_type": "voice",
+      "description": "AI Voice Receptionist that handles inbound voice calls, greets callers, answers FAQs using business knowledge base, captures caller details (name, purpose, callback number), and generates post-call summaries.",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "69a544a4f572c99c0ffc06a5",
+      "rag_name": "voicereceptionistkb0qw8",
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "alloy"
+      }
+    }
+  ]
+}

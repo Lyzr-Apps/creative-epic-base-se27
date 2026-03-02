@@ -1,0 +1,37 @@
+{
+  "agents": [
+    {
+      "agent_id": "69a544b5121d82a3e0624b02",
+      "name": "Voice Receptionist Agent",
+      "agent_type": "voice",
+      "node_id": "voice_receptionist_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "69a544a4f572c99c0ffc06a5",
+      "rag_name": "voicereceptionistkb0qw8",
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "alloy"
+      },
+      "voice_enabled": true,
+      "image_output_config": null,
+      "file_output": false
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69a544a4f572c99c0ffc06a5",
+      "rag_name": "voicereceptionistkb0qw8",
+      "display_name": "voice_receptionist_kb",
+      "description": "Knowledge base for the AI Voice Receptionist containing business FAQs, company information, services, operating hours, contact details, and other business documents to help answer caller questions.",
+      "linked_agent_id": "69a544b5121d82a3e0624b02",
+      "linked_agent_name": "Voice Receptionist Agent"
+    }
+  ],
+  "schedules": []
+}
